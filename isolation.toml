@@ -1,0 +1,4 @@
+[product]
+name = "irrigation_8out_slave"
+present = ["libesp_driver_gpio.a", "libesp_driver_i2c.a", "libesp_driver_uart.a"]
+absent = ["libesp_wifi.a", "libbt.a", "libmqtt.a", "libDemeterWiFi.a", "libUnifiedProvisioning.a", "libDemeterPlatformSync.a", "libDemeterPbniotOta.a"]
